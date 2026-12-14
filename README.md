@@ -41,7 +41,7 @@ summary: 1 checked, 0 alert(s)
 
 ## Lite vs Pro
 
-| | lite (free) | [Pro ($19)](https://agentechip.com) |
+| | lite (free) | [Pro ($19)](https://qiliang.gumroad.com/l/scndto) |
 |---|---|---|
 | Fixed thresholds (WARN 30d / CRIT 14d) | ✅ | ✅ custom `--warn` / `--crit` |
 | Text report | ✅ | ✅ |
@@ -49,6 +49,8 @@ summary: 1 checked, 0 alert(s)
 | Markdown report file (`--out`) | — | ✅ for status pages / email |
 | Per-domain ports in one run | — | ✅ mixed targets |
 | Buyer-tested, versioned releases | — | ✅ |
+
+Complete the site-health stack: [Dead Link Checker ($19)](https://qiliang.gumroad.com/l/dfyify) · [More tools](https://qiliang.gumroad.com)
 
 ## License
 
